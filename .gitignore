@@ -1,0 +1,6 @@
+bin/
+obj/
+*.o
+retail.conf
+__pycache__/
+*.log

@@ -1,0 +1,4 @@
+db_host=localhost
+db_user=retail
+db_pass=change_me
+db_name=retail_store
